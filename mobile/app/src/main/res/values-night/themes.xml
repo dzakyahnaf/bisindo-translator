@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.BisindoTranslator" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#6CA9FF</item>
+        <item name="colorSecondary">#4DD5C5</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+    </style>
+</resources>
